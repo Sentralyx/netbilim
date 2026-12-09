@@ -4,26 +4,81 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>NetBilim – Hazırlanıyor</title>
+<meta name="theme-color" content="#07204d">
+<title>NetBilim – Çok Yakında</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-         font-family: system-ui, "Segoe UI", Arial, sans-serif; text-align: center;
-         background: linear-gradient(160deg, #0f2a4a, #14606b); color: #fff; }
-  main { padding: 24px; }
-  h1 { font-size: clamp(2.5rem, 9vw, 4.5rem); margin: 0 0 12px; }
-  p { font-size: clamp(1.05rem, 4vw, 1.35rem); margin: 8px 0; opacity: .92; }
-  .yapim { margin-top: 40px; font-size: .95rem; opacity: .75; }
-  .durum {display: inline-block; margin-top: 24px; padding: 10px 22px; border-radius: 999px;
-           background: rgba(255,255,255,.15); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column;
+         font-family: Nunito, system-ui, "Segoe UI", Arial, sans-serif; color: #fff; background: #07204d; }
+  .zemin { position: fixed; inset: 0; z-index: -1; background: url(sahne.webp) center top / cover no-repeat; }
+  .zemin::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(7,32,77,.12) 0%, rgba(7,32,77,.45) 40%, rgba(7,32,77,.94) 100%); }
+
+  header { display: flex; justify-content: center; padding: 22px 20px 0; }
+  .logo { display: inline-flex; align-items: center; gap: 12px; padding: 10px 22px 10px 10px; border-radius: 999px;
+          background: rgba(7,32,77,.88); box-shadow: 0 10px 30px rgba(3,14,38,.35); }
+  .logo i { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%;
+            background: linear-gradient(135deg, #14b8a6, #0f766e); }
+  .logo svg { width: 28px; height: 28px; }
+  .logo b { font-size: 1.45rem; font-weight: 900; letter-spacing: .2px; }
+  .logo b span { color: #2dd4bf; }
+
+  main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 28px 18px; }
+  .kart { width: 100%; max-width: 680px; padding: clamp(30px, 5vw, 48px) clamp(22px, 5vw, 56px); text-align: center;
+          border-radius: 28px; border: 1px solid rgba(255,255,255,.18); background: rgba(7,32,77,.80);
+          -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+          box-shadow: 0 30px 70px rgba(3,14,38,.45); }
+  .etiket { display: inline-flex; align-items: center; gap: 9px; padding: 7px 16px; border-radius: 999px;
+            background: rgba(45,212,191,.16); color: #7ff0df; font-size: .8rem; font-weight: 800;
+            letter-spacing: 1.6px; }
+  .etiket::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #2dd4bf;
+                    animation: nabiz 1.8s ease-in-out infinite; }
+  h1 { margin: 20px 0 14px; font-size: clamp(2.1rem, 6.4vw, 3.5rem); font-weight: 900; line-height: 1.12;
+       letter-spacing: -.5px; }
+  h1 span { color: #2dd4bf; white-space: nowrap; }
+  .aciklama { max-width: 440px; margin: 0 auto; font-size: clamp(1rem, 2.6vw, 1.15rem); line-height: 1.65; color: #d5def3; }
+  .cubuk { position: relative; height: 6px; max-width: 320px; margin: 30px auto 0; overflow: hidden;
+           border-radius: 6px; background: rgba(255,255,255,.14); }
+  .cubuk::before { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; border-radius: 6px;
+                   background: linear-gradient(90deg, #14b8a6, #7ff0df); animation: kay 2.2s ease-in-out infinite; }
+
+  footer { padding: 0 18px 26px; text-align: center; }
+  footer p { font-size: .74rem; font-weight: 800; letter-spacing: 2.4px; color: #9fb0d6; }
+  footer ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 12px; list-style: none; }
+  footer li { padding: 9px 20px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22);
+              background: rgba(255,255,255,.08); font-weight: 700; font-size: 1rem; }
+
+  @keyframes nabiz { 50% { opacity: .35; transform: scale(.75); } }
+  @keyframes kay { 0% { left: -40%; } 100% { left: 100%; } }
+  @media (prefers-reduced-motion: reduce) { .etiket::before, .cubuk::before { animation: none; } .cubuk::before { left: 30%; } }
 </style>
 </head>
 <body>
+<div class="zemin" aria-hidden="true"></div>
+
+<header>
+  <div class="logo">
+    <i><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.5 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></i>
+    <b>Net<span>Bilim</span></b>
+  </div>
+</header>
+
 <main>
-  <h1>NetBilim</h1>
-  <p>Sitemiz hazırlanıyor.</p>
-  <p>Çok yakında sizlerle.</p>
-  <p class="durum">Hazırlanıyor…</p>
-  <p class="yapim">Hüseyin US yapımı</p>
+  <section class="kart">
+    <div class="etiket">HAZIRLANIYOR</div>
+    <h1>Yeni sitemiz <span>çok yakında</span> yayında</h1>
+    <p class="aciklama">Sizin için özenle çalışıyoruz. Kısa süre sonra burada buluşalım.</p>
+    <div class="cubuk" aria-hidden="true"></div>
+  </section>
 </main>
+
+<footer>
+  <p>HAZIRLAYANLAR</p>
+  <ul>
+    <li>M. Hanifi Kaya</li>
+    <li>Hüseyin US</li>
+  </ul>
+</footer>
 </body>
 </html>
