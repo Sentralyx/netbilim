@@ -16,13 +16,7 @@
     background: linear-gradient(180deg, rgba(7,32,77,.12) 0%, rgba(7,32,77,.45) 40%, rgba(7,32,77,.94) 100%); }
 
   header { display: flex; justify-content: center; padding: 22px 20px 0; }
-  .logo { display: inline-flex; align-items: center; gap: 12px; padding: 10px 22px 10px 10px; border-radius: 999px;
-          background: rgba(7,32,77,.88); box-shadow: 0 10px 30px rgba(3,14,38,.35); }
-  .logo i { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%;
-            background: linear-gradient(135deg, #14b8a6, #0f766e); }
-  .logo svg { width: 28px; height: 28px; }
-  .logo b { font-size: 1.45rem; font-weight: 900; letter-spacing: .2px; }
-  .logo b span { color: #2dd4bf; }
+  .logo { width: clamp(220px, 22vw, 300px); height: auto; filter: drop-shadow(0 10px 18px rgba(3,14,38,.55)); }
 
   main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 28px 18px; }
   .kart { width: 100%; max-width: 680px; padding: clamp(30px, 5vw, 48px) clamp(22px, 5vw, 56px); text-align: center;
@@ -58,10 +52,7 @@
 <div class="zemin" aria-hidden="true"></div>
 
 <header>
-  <div class="logo">
-    <i><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 9C13 6.5 9 6 5 7v17c4-1 8-.5 11 2 3-2.5 7-3 11-2V7c-4-1-8-.5-11 2z"/><path d="M16 9v17"/></svg></i>
-    <b>Net<span>Bilim</span></b>
-  </div>
+  <img class="logo" src="logo.webp" width="720" height="397" alt="NetBilim">
 </header>
 
 <main>
